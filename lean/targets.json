@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "ecd2c1059d85bbaf9a0e0e5fdeece2e5c0932018eadbf130879c84e684f499b2",
-      "source": {
-        "revision": "99c5464d7489b5a744d22e045c58d4dcb561619a",
-        "path": "README.md",
-        "sha256": "4143bc0d0de8e192fd072e91edc06d4f95a9067cf058ab72064f1c41aad72bfb",
-        "authors": [
-          "Peter Frankl"
-        ],
-        "locator": "Section 1, Theorem 1.3 part (ii), page 2",
-        "prior_credit": "Peter Frankl supplied the cited multiply intersecting family result."
-      },
       "reading": {
         "en": {
           "statement": "Let $r\\ge 3$ and let $n\\ge 1$ be the size of the ground set. Suppose the family is covering, is $r$-wise union, and the union of any three members omits at least three ground points. Then its size is at most $7\\cdot 2^n/64$.",
@@ -35,7 +23,43 @@
           "title": "任意三重并集至少遗漏三点时的大小上界",
           "value": "此命题独立列出有限并集族论证中使用的条件和结论，便于核验。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The triple deficit is the cardinality condition with an additive margin of three. The fixed coefficient is expressed by cross multiplication.",
+        "correspondence": {
+          "conclusion": "The triple deficit is the cardinality condition with an additive margin of three. The fixed coefficient is expressed by cross multiplication.",
+          "correspondence": "The triple deficit is the cardinality condition with an additive margin of three. The fixed coefficient is expressed by cross multiplication.",
+          "definitions": "The ground set is the labeled finite set of the indicated size. A family consists of distinct subsets. Degrees count family members containing the point. Choices of members allow repetition.",
+          "hypotheses": "The ground is nonempty, the arity is at least three, every point occurs in a member, no arity-sized union covers the ground and every triple leaves at least three points.",
+          "reviewer": "site-review-MVdAJDehq0beB-PKjkC3INvpr1E5odO1T_xzsV-fgtE",
+          "scope": "Section 1, Theorem 1.3 part (ii), page 2",
+          "source_statement": "Let $r\\ge 3$ and let $n\\ge 1$ be the size of the ground set. Suppose the family is covering, is $r$-wise union, and the union of any three members omits at least three ground points. Then its size is at most $7\\cdot 2^n/64$."
+        },
+        "dependencies": "Mathlib finite sets, products and sums, and real square roots and powers for the Fourier bound.",
+        "domains": "Finite subsets, finite families, natural cardinalities and real scalars where indicated.",
+        "evidence": {
+          "audit_sha256": "034ac2c6167196b66c2cf969a4887ecee6e50b5496a7aea30eac1abfd5be2372",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c512a327242da9add9413c009f7cb34ff32f8ec8a0673fc6b279eb1632d13e5f"
+        },
+        "nonvacuity": "The finite domain includes empty families when coverage or nonemptiness is not required. A singleton family or a family of all singletons supplies a finite test in the relevant positive ground-set cases.",
+        "preparer": "site-publication-99c5464d7489b5a744d22e045c58d4dcb561619a",
+        "reviewer": "site-review-MVdAJDehq0beB-PKjkC3INvpr1E5odO1T_xzsV-fgtE",
+        "source_sha256": "4143bc0d0de8e192fd072e91edc06d4f95a9067cf058ab72064f1c41aad72bfb",
+        "target_digest": "ecd2c1059d85bbaf9a0e0e5fdeece2e5c0932018eadbf130879c84e684f499b2"
+      },
+      "source": {
+        "authors": [
+          "Peter Frankl"
+        ],
+        "locator": "Section 1, Theorem 1.3 part (ii), page 2",
+        "path": "README.md",
+        "prior_credit": "Peter Frankl supplied the cited multiply intersecting family result.",
+        "revision": "99c5464d7489b5a744d22e045c58d4dcb561619a",
+        "sha256": "4143bc0d0de8e192fd072e91edc06d4f95a9067cf058ab72064f1c41aad72bfb"
+      },
+      "state": "ready",
+      "target_digest": "ecd2c1059d85bbaf9a0e0e5fdeece2e5c0932018eadbf130879c84e684f499b2"
     }
   }
 }
