@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A covered ground set of fewer than six points cannot satisfy the triple restriction. Select members through three different points or repeat members if needed.",
+      "clause": "source-result",
+      "conclusion": "Multiplying through by sixty-four gives exactly seven times the size of the whole powerset as the upper bound.",
+      "definitions": "Covering means every vertex has a containing member. Triple deficit at least three means that every triple union misses at least three vertices.",
+      "dependencies": "The complement of a union is the intersection of the complements. Thus covering becomes nontriviality and the triple union deficit becomes triple intersection.",
+      "hypotheses": "The target imposes the covering and union hypotheses along with the triple restriction. The corrected bilingual text now states these premises.",
+      "nonvacuity": "On six points the family of the empty set and all singleton subsets has size seven and satisfies the hypotheses at arity three.",
+      "quantifiers": "The target includes all positive finite sizes and arities at least three, and every eligible family.",
+      "scope_and_credit": "This is Theorem one dot three part two. The underlying proof is Frankl’s Theorem four part two, cited in the fixed author copy.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "c512a327242da9add9413c009f7cb34ff32f8ec8a0673fc6b279eb1632d13e5f",
+  "repository": "lean4human/L4H-20261215-013600-8DBB-ThreeUnionDeficitSizeBound",
+  "reviewer_operation": "site-review-MVdAJDehq0beB-PKjkC3INvpr1E5odO1T_xzsV-fgtE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I checked the complete claim and the dependencies at Section 1, Theorem 1.3 part (ii), page 2 against the exact frozen proposition. The public statements now give the positive ground-set size, lower arity bound, covering and union restrictions explicitly in both languages.",
+  "source_digest": "4143bc0d0de8e192fd072e91edc06d4f95a9067cf058ab72064f1c41aad72bfb",
+  "target_id": "proposition"
+}
