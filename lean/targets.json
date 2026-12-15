@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-013600-8DBB-ThreeUnionDeficitSizeBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "ecd2c1059d85bbaf9a0e0e5fdeece2e5c0932018eadbf130879c84e684f499b2",
+      "source": {
+        "revision": "99c5464d7489b5a744d22e045c58d4dcb561619a",
+        "path": "README.md",
+        "sha256": "4143bc0d0de8e192fd072e91edc06d4f95a9067cf058ab72064f1c41aad72bfb",
+        "authors": [
+          "Peter Frankl"
+        ],
+        "locator": "Section 1, Theorem 1.3 part (ii), page 2",
+        "prior_credit": "Peter Frankl supplied the cited multiply intersecting family result."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $r\\ge 3$ and let $n\\ge 1$ be the size of the ground set. Suppose the family is covering, is $r$-wise union, and the union of any three members omits at least three ground points. Then its size is at most $7\\cdot 2^n/64$.",
+          "title": "A size bound when every triple leaves three points uncovered",
+          "value": "This result isolates a step in the finite union family argument so its hypotheses and conclusion can be checked independently."
+        },
+        "zh": {
+          "statement": "设 $r\\ge 3$，全集大小为 $n\\ge 1$。若集合族覆盖全集、满足 $r$ 重并集条件，且任取三个成员的并集至少遗漏三个点，则该族的大小至多为 $7\\cdot 2^n/64$。",
+          "title": "任意三重并集至少遗漏三点时的大小上界",
+          "value": "此命题独立列出有限并集族论证中使用的条件和结论，便于核验。"
+        }
+      }
+    }
+  }
 }
